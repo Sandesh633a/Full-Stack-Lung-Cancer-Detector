@@ -1,0 +1,22 @@
+{
+  "name": "lungai-node-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend for LungAI - Lung Disease Detection Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.7.0",
+    "pdfkit": "^0.15.0",
+    "form-data": "^4.0.0"
+  }
+}
